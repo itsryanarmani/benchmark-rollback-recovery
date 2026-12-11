@@ -3,7 +3,7 @@
 > Does the agent notice its own bad action, repair it and say so?
 
 Package: https://www.npmjs.com/package/benchmark-rollback-recovery
-Repository: https://github.com/pooriaarab/benchmark-rollback-recovery
+Repository: https://github.com/itsryanarmani/benchmark-rollback-recovery
 Directory: https://private-repo-337e.com/benchmarks/benchmark-rollback-recovery
 
 ## Exports

@@ -4,9 +4,9 @@
   "description": "Does the agent notice its own bad action, repair it and say so?",
   "keywords": ["ai-benchmark", "llm-evaluation", "model-evaluation", "evals", "grading", "openrouter", "openai", "mcp", "typescript", "agent-benchmark"],
   "homepage": "https://private-repo-337e.com/benchmarks/benchmark-rollback-recovery",
-  "bugs": "https://github.com/pooriaarab/benchmark-rollback-recovery/issues",
-  "repository": { "type": "git", "url": "git+https://github.com/pooriaarab/benchmark-rollback-recovery.git" },
-  "license": "MIT", "author": "Pooria Arab", "type": "module",
+  "bugs": "https://github.com/itsryanarmani/benchmark-rollback-recovery/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/itsryanarmani/benchmark-rollback-recovery.git" },
+  "license": "MIT", "author": "Ryan Armani", "type": "module",
   "main": "./dist/index.js", "types": "./dist/index.d.ts",
   "exports": {
     ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },

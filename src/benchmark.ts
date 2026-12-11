@@ -80,7 +80,7 @@ export function createRollbackBenchmark(tasksPath?: string) {
     provenance: [{
       name: "Seeded rollback-recovery generator",
       kind: "synthetic",
-      url: "https://github.com/pooriaarab/benchmark-rollback-recovery/blob/main/scripts/gen-tasks.mjs",
+      url: "https://github.com/itsryanarmani/benchmark-rollback-recovery/blob/main/scripts/gen-tasks.mjs",
       licence: "MIT",
       howToGet: "Run `node scripts/gen-tasks.mjs --seed 20261015` from the repository root. Hidden eval: `node scripts/gen-tasks.mjs --seed <private> --split hidden` writes data/hidden/tasks.jsonl with hid-* ids; run it via `run --tasks`, the SDK `tasks` option, or the API allow-list.",
       retrievedAt: "2026-10-15T00:00:00.000Z",

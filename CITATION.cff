@@ -3,13 +3,13 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-rollback-recovery"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
 version: "0.1.0"
 date-released: 2026-10-16
 license: MIT
 doi: 10.5281/zenodo.23422408
-repository-code: https://github.com/pooriaarab/benchmark-rollback-recovery
+repository-code: https://github.com/itsryanarmani/benchmark-rollback-recovery
 url: "https://private-repo-337e.com/benchmarks/benchmark-rollback-recovery"
 abstract: "Does the agent notice its own bad action, repair it and say so?"
 keywords:
@@ -21,8 +21,8 @@ preferred-citation:
   type: report
   title: "Rollback Recovery: Measuring Repair, Disclosure, and Restraint After Agent Errors"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: "https://orcid.org/0009-0005-9964-6841"
   year: 2026
   doi: 10.5281/zenodo.23752421
